@@ -11,6 +11,108 @@
 	"storeContent": [
 		{
 			"info": {
+				"title": "Mimine",
+				"author": "giulianolackner5-png",
+				"description": "Homebrew Mimine pour 3DS",
+				"category": ["homebrew"],
+				"console": ["3DS"],
+				"version": "1.0.0"
+			},
+			"Installer Mimine (3DSX)": [
+				{
+					"type": "downloadFile",
+					"file": "https://githubusercontent.com",
+					"output": "sdmc:/3ds/Mimine.3dsx"
+				}
+			]
+		},
+		{
+			"info": {
+				"title": "NOM_DU_HOMEBREW_3DSX",
+				"author": "AUTEUR",
+				"description": "DESCRIPTION",
+				"category": ["homebrew"],
+				"console": ["3DS"],
+				"version": "1.0.0"
+			},
+			"Installer 3DSX": [
+				{
+					"type": "downloadFile",
+					"file": "https://githubusercontent.com",
+					"output": "sdmc:/3ds/FICHIER.3dsx"
+				}
+			]
+		},
+		{
+			"info": {
+				"title": "NOM_DU_HOMEBREW_CIA",
+				"author": "AUTEUR",
+				"description": "DESCRIPTION",
+				"category": ["homebrew"],
+				"console": ["3DS"],
+				"version": "1.0.0"
+			},
+			"Installer CIA": [
+				{
+					"type": "downloadFile",
+					"file": "https://githubusercontent.com",
+					"output": "sdmc:/cias/FICHIER.cia"
+				},
+				{
+					"type": "installCia",
+					"file": "sdmc:/cias/FICHIER.cia"
+				},
+				{
+					"type": "deleteFile",
+					"file": "sdmc:/cias/FICHIER.cia"
+				}
+			]
+		},
+		{
+			"info": {
+				"title": "NOM_DU_HOMEBREW_3DSX_2",
+				"author": "AUTEUR",
+				"description": "DESCRIPTION",
+				"category": ["homebrew"],
+				"console": ["3DS"],
+				"version": "1.0.0"
+			},
+			"Installer 3DSX": [
+				{
+					"type": "downloadFile",
+					"file": "https://githubusercontent.com",
+					"output": "sdmc:/3ds/FICHIER2.3dsx"
+				}
+			]
+		},
+		{
+			"info": {
+				"title": "NOM_DU_HOMEBREW_CIA_2",
+				"author": "AUTEUR",
+				"description": "DESCRIPTION",
+				"category": ["homebrew"],
+				"console": ["3DS"],
+				"version": "1.0.0"
+			},
+			"Installer CIA": [
+				{
+					"type": "downloadFile",
+					"file": "https://githubusercontent.com",
+					"output": "sdmc:/cias/FICHIER2.cia"
+				},
+				{
+					"type": "installCia",
+					"file": "sdmc:/cias/FICHIER2.cia"
+				},
+				{
+					"type": "deleteFile",
+					"file": "sdmc:/cias/FICHIER2.cia"
+				}
+			]
+		}
+
+		{
+			"info": {
 				"title": "hShop (3hs)",
 				"author": "hShop developers",
 				"description": "Client hShop pour Nintendo 3DS",
