@@ -1,0 +1,29 @@
+{
+	"storeInfo": {
+		"title": "Mon UniStore",
+		"author": "Nirrox",
+		"description": "Ma liste d'applications 3DS",
+		"version": 3,
+		"file": "mon_store.unistore",
+		"url": "https://exemple.com"
+	},
+	"storeContent": [
+		{
+			"info": {
+				"title": "Mon Application",
+				"author": "Createur",
+				"description": "Description de l'application",
+				"category": ["utilitaire"],
+				"console": ["3DS"],
+				"version": "1.0.0"
+			},
+			"Telecharger l'app": [
+				{
+					"type": "downloadFile",
+					"file": "https://exemple.com",
+					"output": "sdmc:/3ds/fichier.3dsx"
+				}
+			]
+		}
+	]
+}
