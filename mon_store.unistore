@@ -1,8 +1,8 @@
 {
 	"storeInfo": {
 		"title": "Mon UniStore",
-		"author": "Nirrox",
-		"description": "Ma liste d'applications 3DS",
+		"author": "VotreNom",
+		"description": "Catalogue de fichiers 3DSX et CIA",
 		"version": 3,
 		"file": "mon_store.unistore",
 		"url": "https://exemple.com"
@@ -10,18 +10,26 @@
 	"storeContent": [
 		{
 			"info": {
-				"title": "Mon Application",
-				"author": "Createur",
-				"description": "Description de l'application",
+				"title": "hShop (3hs)",
+				"author": "hShop developers",
+				"description": "Client hShop pour Nintendo 3DS",
 				"category": ["utilitaire"],
 				"console": ["3DS"],
-				"version": "1.0.0"
+				"version": "1.6.2"
 			},
-			"Telecharger l'app": [
+			"Installer 3hs (CIA)": [
 				{
 					"type": "downloadFile",
-					"file": "https://exemple.com",
-					"output": "sdmc:/3ds/fichier.3dsx"
+					"file": "https://download2.erista.me/3hs/3hs.cia",
+					"output": "sdmc:/cias/3hs.cia"
+				},
+				{
+					"type": "installCia",
+					"file": "sdmc:/cias/3hs.cia"
+				},
+				{
+					"type": "deleteFile",
+					"file": "sdmc:/cias/3hs.cia"
 				}
 			]
 		}
