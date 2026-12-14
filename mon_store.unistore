@@ -1,12 +1,13 @@
 {
 	"storeInfo": {
-		"title": "Mon UniStore",
-		"author": "VotreNom",
-		"description": "Catalogue de fichiers 3DSX et CIA",
+		"title": "Nirrox Store 3DS",
+		"author": "giulianolackner5-png",
+		"description": "Catalogue 3DSX et CIA",
 		"version": 3,
 		"file": "mon_store.unistore",
-		"url": "https://exemple.com"
+		"url": "https://raw.githubusercontent.com/giulianolackner5-png/Nirrox-store-3DS/refs/heads/main/mon_store.unistore"
 	},
+
 	"storeContent": [
 		{
 			"info": {
